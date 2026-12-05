@@ -5,7 +5,7 @@
 image:
   repository: ghcr.io/linuxserver/cura
   pullPolicy: IfNotPresent
-  tag: 5.14.0@sha256:3b160c8d1337d214d840d6be7a63904f84e34725bbb3f607bd2dd63262281e19
+  tag: 5.14.0@sha256:bd2d824fd8e96ac58984adf91531088aa2b2a8767be743acda6dfb3ff9fed7be
 
 imagePullSecrets: []
 nameOverride: ""
