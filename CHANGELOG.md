@@ -5,6 +5,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+## v0.12.214 - 2026-12-05
+
+### ⛓️ Dependencies
+- Updated ghcr.io/linuxserver/cura:5.14.0 docker digest to bd2d824
+
 ## v0.12.213 - 2026-11-30
 
 ### ⛓️ Dependencies
