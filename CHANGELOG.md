@@ -5,6 +5,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+## v0.12.217 - 2026-12-09
+
+### ⛓️ Dependencies
+- Updated ghcr.io/linuxserver/orcaslicer:2.5.3 docker digest to c7c8488
+
 ## v0.12.216 - 2026-12-09
 
 ### ⛓️ Dependencies
