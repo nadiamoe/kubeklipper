@@ -20,7 +20,7 @@ klipper:
   image:
     repository: mkuf/klipper
     pullPolicy: IfNotPresent
-    tag: "v0.13.0@sha256:a7dd205c1c7cdb55283b9a3c70e1462818c5a7251bc4b0df139a3d8e5cc90dde"
+    tag: "v0.14.0@sha256:20df5fecaf12512ea6468f25a3300b7532bb71a00b0628dd22f9d18536afd856"
 
   securityContext:
     readOnlyRootFilesystem: true
