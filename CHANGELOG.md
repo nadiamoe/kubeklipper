@@ -5,6 +5,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+## v0.12.224 - 2026-12-26
+
+### ⛓️ Dependencies
+- Updated ghcr.io/mainsail-crew/mainsail to v2.20.0
+- Updated alexxit/go2rtc to v1.11.0
+- Updated mkuf/klipper to v0.14.0
+
 ## v0.12.223 - 2026-12-23
 
 ### ⛓️ Dependencies
